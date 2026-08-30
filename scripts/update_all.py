@@ -118,6 +118,10 @@ def main():
         # Step 3: Rebuild league-level processed outputs.
         run_script("build_roster_summary.py")
         run_script("build_keeper_summary.py")
+        run_script("build_keeper_cost_summary.py")
+        run_script("build_draft_board.py")
+        run_script("build_available_player_pool.py")
+        run_script("build_draft_pick_context.py")
 
     except subprocess.CalledProcessError as error:
         print("\n" + "!" * 80)
