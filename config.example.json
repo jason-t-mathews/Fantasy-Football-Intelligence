@@ -1,0 +1,12 @@
+{
+    "sleeper": {
+        "username": "YOUR_SLEEPER_USERNAME",
+        "user_id": "YOUR_SLEEPER_USER_ID",
+        "sport": "nfl"
+    },
+    "current_season": "2026",
+    "primary_league": {
+        "name": "YOUR_LEAGUE_NAME",
+        "league_id": "YOUR_LEAGUE_ID"
+    }
+}
